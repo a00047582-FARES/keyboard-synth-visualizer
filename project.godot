@@ -1,0 +1,10 @@
+
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="Keyboard Synth Visualizer"
+run/main_scene="res://Main.tscn"
+
+[rendering]
+renderer/rendering_method="forward_plus"
